@@ -1,0 +1,6 @@
+Welcome to the learn_guava wiki!
+**1130**
+1、使用moreObjects来处理字符串toString
+2、使用preConditions来处理，有错误msg格式化
+3、使用ImmutableXXX.<>builder.add().add().build()方式来使用
+   拷贝使用的时候，建议用ofCopy(Collection类型)，避免线性时间拷贝
